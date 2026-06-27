@@ -33,6 +33,7 @@ feel free to use these emojis: https://gist.github.com/rxaviers/7360908 :relaxed
 - [jadijadi ❤️](https://github.com/jadijadi)
 - zohre babaei
 - [Mahdi Moeini](https://github.com/M-Moeini)
+- [Majid Hadadian](https://github.com/Majid-Hadadidan)
 - [Daniyal :new_moon:](https://github.com/fs0c1eTy00)
 - [Ashkan Fareghi](https://github.com/AshkanFareghi)
 - [BazarganDev ❤️](https://github.com/BazarganDev)
